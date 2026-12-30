@@ -1,0 +1,5 @@
+podaci/
+__pycache__/
+.venv/
+*.pyc
+.env
