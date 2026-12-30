@@ -1,0 +1,9 @@
+services:
+  redis:
+    image: redis:7
+    command: ["redis-server", "--appendonly", "yes", "--appendfsync", "everysec"]
+    volumes:
+      - redis-podaci:/data
+
+volumes:
+  redis-podaci:
